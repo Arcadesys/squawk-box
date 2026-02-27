@@ -1,0 +1,29 @@
+{
+  "name": "squawk-box",
+  "version": "1.0.0",
+  "description": "Multi-channel communication assistant with voice synthesis and SMS integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js",
+    "webhook": "node twilio/webhook-server.js"
+  },
+  "keywords": [
+    "discord",
+    "twilio",
+    "elevenlabs",
+    "ai",
+    "assistant",
+    "voice",
+    "sms",
+    "claude"
+  ],
+  "author": "The Arcades",
+  "license": "MIT",
+  "dependencies": {
+    "node-fetch": "^2.6.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
